@@ -1,1 +1,1 @@
-Welcome to the biofloat wiki!
+Introduction of biofloat to the oceanographic community with this [poster](https://github.com/biofloat/biofloat/blob/master/doc/presentations/2015_AGUOxygenPoster.pdf) presented at the 2015 Fall AGU meeting.
